@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+  
+<html>
+  
+<head>
+  
+<meta charset="utf-8">
+  
+<title>Gabriel Munyaka Kimondo - Resume</title>
+  
+<style>
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    
+    font-family: Arial, sans-serif;
+
+    font-size: 10.5pt;
+
+    color: #000;
+
+    background: #fff;
+    
+    padding: 18px 28px;
+
+    max-width: 820px;
+
+    margin: 0 auto;
+
+}
+
+
+
+  /* NAME */
+
+  h1 {
+    
+    text-align: center;
+
+    font-size: 20pt;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 4px;
+
+}
+
+
+
+  /* CONTACT ROW */
+
+  .contact {
+    
+    text-align: center;
+
+    font-size: 9.5pt;
+
+    margin-bottom: 10px;
+
+    color: #222;
+
+}
+
+
+
+  /* SECTION HEADERS */
+
+  h2 {
+    
+    font-size: 10.5pt;
+
+    font-weight: bold;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+
+    border-bottom: 1.5px solid #000;
+
+    padding-bottom: 1px;
+
+    margin-top: 9px;
+
+    margin-bottom: 4px;
+
+}
+
+
+
+  /* PARAGRAPHS */
+
+  p { font-size: 10.5pt; margin-bottom: 2px; line-height: 1.35; }
+
+
+
+  /* JOB / EDU ROW */
+
+  .entry-header {
+    
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: baseline;
+
+    margin-top: 5px;
+
+    margin-bottom: 0;
+
+}
+
+  .entry-title { font-weight: bold; font-size: 10.5pt; }
+
+  .entry-date { font-style: italic; font-size: 10pt; white-space: nowrap; }
+
+  .entry-org { font-style: italic; font-size: 10pt; margin-bottom: 2px; }
+
+
+
+  /* BULLETS */
+
+  ul { margin: 2px 0 4px 18px; padding: 0; }
+
+  li { font-size: 10.5pt; margin-bottom: 1px; line-height: 1.35; }
+
+
+
+  /* SKILLS INLINE */
+
+  .skills-inline { font-size: 10.5pt; line-height: 1.5; }
+
+
+
+  /* KEY STRENGTHS PILLS */
+
+  .strengths { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; margin-bottom: 2px; }
+
+  .pill {
+    
+    background: #f0f0f0;
+    
+    border: 1px solid #ccc;
+
+    border-radius: 10px;
+
+    padding: 1px 8px;
+
+    font-size: 9.5pt;
+
+  }
+
+
+
+  /* PROJECT BOX */
+
+  .project-box {
+    
+    border-left: 3px solid #333;
+
+    padding-left: 8px;
+
+    margin-top: 4px;
+
+    margin-bottom: 2px;
+
+}
+
+
+
+  /* REFERENCES */
+
+  .ref-row { display: flex; gap: 30px; margin-top: 4px; }
+
+  .ref-item { flex: 1; }
+    
+
+    
+  /* PRINT */
+    
+  @media print {
+    
+    body { padding: 12px 20px; }
+
+    @page { margin: 0.5cm; size: A4; }
+
+}
+
+</style>
+  
+</head>
+  
+<body>
+  
+
+  
+<!-- NAME -->
+  
+<h1>Gabriel Munyaka Kimondo</h1>
+
+
+
+<!-- CONTACT -->
+
+<div class="contact">
+
+  📍 Nyahururu, Laikipia, Kenya &nbsp;|&nbsp;
+
+  ✉ gabrielmunyaka@gmail.com &nbsp;|&nbsp;
+
+  📞 +254797891443 &nbsp;|&nbsp;
+
+  💼 in/gabriel-kim-14b902305
+    
+</div>
+    
+
+    
+<!-- SUMMARY -->
+    
+<h2>Summary</h2>
+    
+<p>Electrical Engineering Technologist with real-world experience in industrial power systems, automation, and electrical maintenance. Passionate about technology, from PLC systems and motor repairs to computers and digital tools. A reliable, professional team player who takes pride in solving problems and getting things done right. Looking to bring both engineering and tech skills to a team where I can grow and add value.</p>
+    
+
+    
+<!-- KEY STRENGTHS -->
+    
+<h2>Key Strengths</h2>
+    
+<div class="strengths">
+    
+  <span class="pill">Teamwork &amp; Collaboration</span>
+    
+  <span class="pill">Problem-Solving</span>
+    
+  <span class="pill">Attention to Detail</span>
+
+  <span class="pill">Fast Learner</span>
+
+  <span class="pill">Adaptability</span>
+    
+  <span class="pill">Digital Literacy</span>
+    
+  <span class="pill">Communication</span>
+    
+</div>
+    
+
+    
+<!-- EXPERIENCE -->
+    
+<h2>Experience</h2>
+    
+
+    
+<!-- Ragati -->
+    
+<div class="entry-header">
+    
+  <span class="entry-title">Electrical Technician (Attachment)</span>
+    
+  <span class="entry-date">May 2025 – Aug 2025</span>
+    
+</div>
+    
+<div class="entry-org">Ragatitea Factory &nbsp;|&nbsp; Mathira, Kenya</div>
+    
+<ul>
+    
+  <li>Electrical maintenance of industrial power systems: generators, conveyors, boilers, PLC automation.</li>
+    
+  <li>3-phase motor diagnosis, repair and rewinding; minimized equipment downtime.</li>
+    
+  <li>Documented maintenance logs and followed SOPs ensuring safety compliance.</li>
+
+</ul>
+
+
+
+<!-- Ministry of Lands -->
+    
+<div class="entry-header">
+    
+  <span class="entry-title">Data Collection Clerk</span>
+
+  <span class="entry-date">December 2025 (1 week)</span>
+
+</div>
+
+<div class="entry-org">Ministry of Lands &nbsp;|&nbsp; Kenya</div>
+    
+<ul>
+    
+  <li>Collected data on local plot owners and government land details to support issuance of title deeds.</li>
+    
+  <li>Worked as part of a field team, accurately recording land ownership data within tight deadlines.</li>
+    
+</ul>
+    
+
+    
+<!-- IEBC -->
+    
+<div class="entry-header">
+    
+  <span class="entry-title">Elections Clerk</span>
+    
+  <span class="entry-date">August 2022</span>
+    
+</div>
+    
+<div class="entry-org">Independent Electoral &amp; Boundaries Commission (IEBC) &nbsp;|&nbsp; Kenya</div>
+    
+<ul>
+    
+  <li>Operated electronic digital voting systems during the 2022 General Elections.</li>
+    
+  <li>Counted and verified votes; verified voter identification and managed ballot procedures.</li>
+    
+</ul>
+    
+
+    
+<!-- Dancom -->
+    
+<div class="entry-header">
+    
+  <span class="entry-title">Cyber Cafe Attendant</span>
+
+  <span class="entry-date">Apr 2024 – Sep 2024</span>
+    
+</div>
+    
+<div class="entry-org">Dancom ICT Center &nbsp;|&nbsp; Rumuruti, Laikipia</div>
+    
+<ul>
+    
+  <li>Offered ICT technical support; installed and maintained OS and software applications.</li>
+    
+  <li>Managed customer inquiries; assisted with printing, scanning and computer related tasks.</li>
+
+</ul>
+
+
+
+<!-- EDUCATION -->
+
+<h2>Education</h2>
+
+
+
+<div class="entry-header">
+
+  <span class="entry-title">B.Tech – Electrical &amp; Electronics Engineering (Power Option)</span>
+    
+  <span class="entry-date">2026 – Awaiting Graduation</span>
+    
+</div>
+    
+<p style="margin-left:10px; font-style:italic; font-size:10pt;">Murang'a University of Technology, Murang'a, Kenya</p>
+    
+
+    
+<!-- Final Year Project -->
+    
+<div class="project-box">
+    
+  <p><strong>Final Year Project:</strong> Flywheel Inertial Support System for Grid Stabilization, Frequency &amp; Power Stability with Renewable Energy</p>
+    
+  <p style="font-size:9.8pt; color:#222;">Designed and built a working flywheel energy storage prototype that stores electricity as rotational kinetic energy and releases it instantly on power loss, addressing the growing inertia deficit in renewable energy grids. Built from locally sourced components. Involved mechanical design, electrical circuit design, and experimental testing.</p>
+
+</div>
+
+
+
+<div class="entry-header" style="margin-top:5px;">
+    
+  <span class="entry-title">Certificate in Computer Packages</span>
+    
+  <span class="entry-date">2021</span>
+    
+</div>
+    
+<p style="margin-left:10px; font-style:italic; font-size:10pt;">Dancom Training Institute, Laikipia, Kenya</p>
+
+
+
+<div class="entry-header" style="margin-top:4px;">
+
+  <span class="entry-title">Kenya Certificate of Secondary Education &nbsp;–&nbsp; B+</span>
+    
+  <span class="entry-date">2020</span>
+    
+</div>
+    
+<p style="margin-left:10px; font-style:italic; font-size:10pt;">Kaheti Boy's High School, Mukuruweini, Kenya</p>
+    
+
+    
+<!-- SKILLS -->
+    
+<h2>Skills</h2>
+    
+<p class="skills-inline">
+    
+  Power Systems Analysis &amp; Simulation (ETAP, MATLAB/Simulink) &nbsp;•&nbsp;
+
+  PLC Programming &amp; Industrial Automation &nbsp;•&nbsp;
+
+  Circuit Design &amp; Embedded Systems &nbsp;•&nbsp;
+
+  AutoCAD &nbsp;•&nbsp;
+
+  Electrical Installation, Maintenance &amp; Troubleshooting &nbsp;•&nbsp;
+
+  Computer Hardware &amp; Software (PC assembly, OS, diagnostics) &nbsp;•&nbsp;
+
+  Digital Tools &amp; Computer Expertise (Microsoft Office parkages, Adobe Photoshop) &nbsp;•&nbsp;
+
+  <strong>Valid Driver's Licence</strong> &nbsp;•&nbsp;
+
+  Languages: English, Swahili, Kikuyu
+    
+</p>
+    
+
+    
+<!-- REFERENCES -->
+    
+<h2>References</h2>
+    
+<div class="ref-row">
+    
+  <div class="ref-item">
+    
+    <p><strong>Mr. Waruiru</strong></p>
+    
+    <p>Head, Electrical Department &nbsp;|&nbsp; Ragati tea Factory</p>
+    
+    <p>josephwaruirundiritu@gmail.com &nbsp;|&nbsp; +254723388452</p>
+    
+  </div>
+    
+  <div class="ref-item">
+    
+    <p><strong>Daniel Migui</strong></p>
+    
+    <p>ICT Expert &amp; Owner &nbsp;|&nbsp; Dancom Cyber</p>
+
+    <p>dancomcyber@gmail.com &nbsp;|&nbsp; 0795312248</p>
+    
+  </div>
+    
+</div>
+    
+
+    
+</body>
+    
+</html>
